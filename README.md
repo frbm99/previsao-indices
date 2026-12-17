@@ -1,6 +1,6 @@
 # Previsão Direcional de Índices Bolsistas com Machine Learning, Deep Learning e Análise de Sentimento
 
-Repositório de código da dissertação de mestrado sobre a previsão da **direção diária (t+1)** de três índices bolsistas norte-americanos — **S&P 500**, **DJIA** e **NASDAQ-100** — combinando modelos de machine learning clássico (Random Forest, XGBoost), redes neuronais profundas (LSTM, GRU, Transformer, Deep Transformer), *ensembles* híbridos por *soft-voting* e análise de sentimento de notícias financeiras com FinBERT.
+Repositório de código sobre a previsão da **direção diária (t+1)** de três índices bolsistas norte-americanos — **S&P 500**, **DJIA** e **NASDAQ-100** — combinando modelos de machine learning clássico (Random Forest, XGBoost), redes neuronais profundas (LSTM, GRU, Transformer, Deep Transformer), *ensembles* híbridos por *soft-voting* e análise de sentimento de notícias financeiras com FinBERT.
 
 ## Pipeline experimental
 
